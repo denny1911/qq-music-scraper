@@ -1066,5 +1066,6 @@ if __name__ == "__main__":
     update_schedule_log()
 
     # 2. 每月 1 號中午 12:00 以後，額外執行月報匯出
-    if now_tw.day == 1 and now_tw.hour >= 12:
+    #if now_tw.day == 1 and now_tw.hour >= 12:
+    if True:
         run_monthly_test3_export()
