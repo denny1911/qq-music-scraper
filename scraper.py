@@ -884,9 +884,9 @@ def run_monthly_test3_export():
     now_tw = datetime.now(tz_taiwan)
 
     # 只有在「每月 1 號」且「中午 12:00 以後」才執行
-    if not (now_tw.day == 1 and now_tw.hour >= 12):
-        print(f"⏭️ 目前台灣時間 {now_tw.strftime('%Y-%m-%d %H:%M')}，非每月 1 號 12:00 後，跳過月報匯出。")
-        return
+    #if not (now_tw.day == 1 and now_tw.hour >= 12):
+    #    print(f"⏭️ 目前台灣時間 {now_tw.strftime('%Y-%m-%d %H:%M')}，非每月 1 號 12:00 後，跳過月報匯出。")
+    #    return
 
     # 推算前一個月的 YYMM（例如 12/1 執行 -> 推算 11 月 -> "2611"）
     first_day_this_month = now_tw.replace(day=1)
