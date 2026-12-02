@@ -652,7 +652,8 @@ def main():
     tz_taiwan = timezone(timedelta(hours=8))
     now = datetime.now(tz_taiwan)
 
-    target_date = now - timedelta(days=1)
+    #target_date = now - timedelta(days=1)
+    target_date = datetime(2026, 11, 30, tzinfo=tz_taiwan)
     
     year_str = target_date.strftime("%Y")
     month_str = target_date.strftime("%Y-%m")
