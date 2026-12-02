@@ -1061,10 +1061,10 @@ if __name__ == "__main__":
     tz_taiwan = timezone(timedelta(hours=8))
     now_tw = datetime.now(tz_taiwan)
 
-    # 每月 1 號中午 12:00 以後：只執行月報匯出，不重跑每日榜單抓取
+    # 1. 每日榜單照常執行
+    main()
+    update_schedule_log()
+
+    # 2. 每月 1 號中午 12:00 以後，額外執行月報匯出
     if now_tw.day == 1 and now_tw.hour >= 12:
         run_monthly_test3_export()
-    else:
-        # 一般時間（含每天半夜 00:00）：只執行每日榜單更新
-        main()
-        update_schedule_log()
