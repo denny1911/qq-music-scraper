@@ -13,7 +13,7 @@ import google.generativeai as genai
 import requests
 import random
 from pypinyin import lazy_pinyin
-
+#cmedia測試訊息
 # 1. 頁面基本設定
 st.set_page_config(
     page_title="QQ音樂熱門歌曲挑選系統", page_icon="🎵", layout="wide"
