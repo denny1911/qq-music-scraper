@@ -12,4 +12,5 @@ jobs:
     steps:
       - name: Wake up Streamlit App
         run: |
-          curl -fsSL -A "Mozilla/5.0" "https://qq-music-scraper-zmiazm9yio3gm5xvzfhgkb.streamlit.app/" > /dev/null
+          code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 30 "https://qq-music-scraper-zmiazm9yio3gm5xvzfhgkb.streamlit.app/")
+          echo "HTTP status: $code"
