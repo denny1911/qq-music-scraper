@@ -1,0 +1,15 @@
+name: Keep Streamlit Alive
+
+on:
+  schedule:
+    # 每 6 小時喚醒一次（UTC 0, 6, 12, 18 點）
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+jobs:
+  ping-streamlit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wake up Streamlit App
+        run: |
+          curl -fsSL -A "Mozilla/5.0" "https://qq-music-scraper-zmiazm9yio3gm5xvzfhgkb.streamlit.app/" > /dev/null
